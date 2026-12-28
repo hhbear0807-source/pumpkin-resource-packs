@@ -1,0 +1,7 @@
+.secrets/
+.api_keys/
+*.secret
+*.key
+*_api_key
+.env
+.env.*
